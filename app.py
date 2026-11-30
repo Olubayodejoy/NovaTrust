@@ -13,10 +13,10 @@ model, metrics = train()
 app.mount('/static', StaticFiles(directory=ROOT / 'static'), name='static')
 
 class Scenario(BaseModel):
-    ApplicantIncome: float = Field(ge=0, le=1000000, allow_inf_nan=False)
-    CoapplicantIncome: float = Field(ge=0, le=1000000, allow_inf_nan=False)
-    LoanAmount: float = Field(gt=0, le=10000, allow_inf_nan=False)
-    Loan_Amount_Term: Literal[60, 120, 180, 240, 300, 360, 480]
+    ApplicantIncome: float = Field(ge=150, le=81000, allow_inf_nan=False)
+    CoapplicantIncome: float = Field(ge=0, le=41667, allow_inf_nan=False)
+    LoanAmount: float = Field(ge=9, le=700, allow_inf_nan=False)
+    Loan_Amount_Term: Literal[12, 36, 60, 84, 120, 180, 240, 300, 360, 480]
     Credit_History: Literal[0, 1]
     fictional: Literal[True]
 
@@ -26,7 +26,7 @@ def home():
 
 @app.get('/api/metrics')
 def get_metrics():
-    return metrics
+    return {**metrics, 'release': 'research-audit-1'}
 
 @app.post('/api/scenario')
 def predict(scenario: Scenario):
