@@ -1,4 +1,4 @@
-# NovaTrust V2 — Loan ML Research Lab
+# NovaTrust  — Loan ML Research Lab
 https://novatrust-vf5z.onrender.com/
 A fictional banking-inspired portfolio application by Joy Olubayode. The interactive form runs a real classifier on fictional scenarios. It is solely an educational demonstration of historical dataset label prediction, not a real bank or lending decision service. Never enter real applicant information.
 
