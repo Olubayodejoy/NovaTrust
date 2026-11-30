@@ -1,5 +1,5 @@
 # NovaTrust V2 — Loan ML Research Lab
-
+https://novatrust-vf5z.onrender.com/
 A fictional banking-inspired portfolio application by Joy Olubayode. The interactive form runs a real classifier on fictional scenarios. It is solely an educational demonstration of historical dataset label prediction, not a real bank or lending decision service. Never enter real applicant information.
 
 ## Run locally (Windows / VS Code)
@@ -12,7 +12,7 @@ py -m venv .venv
 .venv\Scripts\python -m uvicorn app:app --host 127.0.0.1 --port 8000
 ```
 
-Open http://127.0.0.1:8000 in your browser. Load a fictional example, adjust values, confirm fictional use and run the experiment. The result shows the model's binary classification (Predicted Eligible or Predicted Not Eligible) and its estimated probability of the positive historical label. These are historical-label predictions for fictional scenarios, not actual lending decisions. To stop, press Ctrl+C.
+Open [http://127.0.0.1:8000](https://novatrust-vf5z.onrender.com/) in your browser. Load a fictional example, adjust values, confirm fictional use and run the experiment. The result shows the model's binary classification (Predicted Eligible or Predicted Not Eligible) and its estimated probability of the positive historical label. These are historical-label predictions for fictional scenarios, not actual lending decisions. To stop, press Ctrl+C.
 
 ## Project structure
 
